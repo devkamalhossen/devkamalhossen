@@ -15,7 +15,7 @@
 </h3>
 
 <p align="center">
-  <img src="/previewimg.png"
+  <img src="/cover.jpg"
        alt="ClientPulse CRM Dashboard"
        width="100%">
 </p>
